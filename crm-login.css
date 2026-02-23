@@ -1,0 +1,735 @@
+:root {
+    --crm-bg: #ffffff;
+    --crm-soft-bg: #f8f9fc;
+    --crm-primary: #157aff;
+    --crm-primary-hover: #0060df;
+    --crm-text-main: #2c3345;
+    --crm-text-muted: #616e88;
+    --crm-border: #e2e8f0;
+    --crm-input-focus: #157aff;
+}
+
+.crm-login-container {
+    display: flex;
+    min-height: 100vh;
+    font-family: 'Inter', -apple-system, sans-serif;
+    background-color: var(--crm-bg);
+}
+
+.crm-login-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4rem;
+    max-width: 550px;
+}
+
+.crm-login-right {
+    flex: 1.2;
+    background-color: var(--crm-soft-bg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.crm-login-form-wrapper {
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+}
+
+.crm-logo-placeholder {
+    font-weight: 900;
+    font-size: 1.5rem;
+    color: var(--crm-primary);
+    margin-bottom: 2rem;
+    display: block;
+}
+
+.crm-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--crm-text-main);
+    margin-bottom: 0.5rem;
+}
+
+.crm-subtitle {
+    font-size: 1rem;
+    color: var(--crm-text-muted);
+    margin-bottom: 2.5rem;
+}
+
+.crm-form-group {
+    margin-bottom: 1.5rem;
+}
+
+.crm-input {
+    width: 100%;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--crm-border);
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    color: var(--crm-text-main);
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.crm-input:focus {
+    border-color: var(--crm-primary);
+}
+
+.crm-next-btn {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--crm-primary);
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-bottom: 2rem;
+}
+
+.crm-next-btn:hover {
+    background-color: var(--crm-primary-hover);
+}
+
+.crm-social-label {
+    font-size: 0.875rem;
+    color: var(--crm-text-muted);
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.crm-social-icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.crm-social-icon-btn {
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--crm-border);
+    border-radius: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: white;
+}
+
+.crm-social-icon-btn:hover {
+    border-color: var(--crm-primary);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.crm-social-icon-btn img,
+.crm-social-icon-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+.crm-signup-prompt {
+    font-size: 0.875rem;
+    color: var(--crm-text-muted);
+}
+
+.crm-signup-link-btn {
+    color: var(--crm-primary);
+    background: none;
+    border: none;
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-left: 0.25rem;
+    cursor: pointer;
+    font-family: inherit;
+    padding: 0;
+}
+
+.crm-signup-link-btn:hover {
+    text-decoration: underline;
+}
+
+/* Right Section Styles */
+.crm-illustration-container {
+    text-align: center;
+    max-width: 450px;
+}
+
+.crm-mock-ui {
+    background: white;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08);
+    margin-bottom: 3rem;
+    position: relative;
+}
+
+.crm-user-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 1rem;
+    background: var(--crm-soft-bg);
+    border-radius: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.crm-user-avatar {
+    width: 24px;
+    height: 24px;
+    background: #ff7a00;
+    border-radius: 50%;
+}
+
+.crm-user-email {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--crm-text-main);
+}
+
+.crm-fingerprint {
+    width: 64px;
+    height: 64px;
+    color: var(--crm-primary);
+    margin: 0 auto;
+}
+
+.crm-right-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--crm-text-main);
+    margin-bottom: 1rem;
+}
+
+.crm-right-desc {
+    font-size: 1rem;
+    color: var(--crm-text-muted);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.crm-learn-more {
+    display: inline-block;
+    padding: 0.75rem 2rem;
+    border: 1px solid var(--crm-primary);
+    color: var(--crm-primary);
+    border-radius: 2rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.crm-learn-more:hover {
+    background: var(--crm-primary);
+    color: white;
+}
+
+.crm-people-illustration {
+    margin-bottom: 2rem;
+    width: 100%;
+    max-width: 300px;
+}
+
+.crm-label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--crm-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+}
+
+.crm-input-error {
+    border-color: #f43f5e !important;
+}
+
+.crm-error-msg {
+    color: #f43f5e;
+    font-size: 0.8125rem;
+    margin-top: -1rem;
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+}
+
+.crm-user-preview {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: var(--crm-soft-bg);
+    border-radius: 0.75rem;
+    margin-bottom: 2rem;
+    border: 1px solid var(--crm-border);
+}
+
+.crm-user-icon {
+    width: 36px;
+    height: 36px;
+    background: var(--crm-primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.crm-user-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.crm-user-email-text {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--crm-text-main);
+}
+
+.crm-edit-email {
+    background: none;
+    border: none;
+    color: var(--crm-primary);
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0;
+    width: fit-content;
+    cursor: pointer;
+    text-align: left;
+}
+
+.crm-password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.crm-pw-toggle {
+    position: absolute;
+    right: 1rem;
+    background: none;
+    border: none;
+    color: var(--crm-primary);
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.crm-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.crm-forgot-pw {
+    font-size: 0.8125rem;
+    color: var(--crm-primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.crm-next-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ========================================
+   Modern CRM Login Page Styles
+   ======================================== */
+
+.crm-login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f3f4f6;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    padding: 20px;
+}
+
+.crm-login-container-modern {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    padding: 40px 48px;
+    width: 100%;
+    max-width: 420px;
+}
+
+.crm-header {
+    margin-bottom: 32px;
+}
+
+.crm-logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #2563eb;
+    letter-spacing: -0.5px;
+}
+
+.crm-login-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.crm-title-modern {
+    font-size: 32px;
+    font-weight: 700;
+    color: #111827;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.5px;
+}
+
+.crm-subtitle-modern {
+    font-size: 15px;
+    color: #6b7280;
+    margin: 0 0 28px 0;
+}
+
+.crm-alert-box {
+    background-color: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin-bottom: 24px;
+    color: #dc2626;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.crm-user-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin-bottom: 24px;
+}
+
+.crm-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #2563eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.crm-avatar span {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.crm-user-details {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+.crm-email {
+    font-size: 14px;
+    font-weight: 500;
+    color: #111827;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.crm-edit-link {
+    background: none;
+    border: none;
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 0;
+    margin-top: 2px;
+    cursor: pointer;
+    width: fit-content;
+    text-decoration: none;
+}
+
+.crm-edit-link:hover {
+    text-decoration: underline;
+}
+
+.crm-form-group {
+    margin-bottom: 20px;
+}
+
+.crm-label-modern {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+}
+
+.crm-password-field {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.crm-input-modern {
+    width: 100%;
+    padding: 14px 80px 14px 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #111827;
+    background: #ffffff;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+}
+
+.crm-input-modern:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.crm-hide-btn {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    color: #6b7280;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 10px;
+    cursor: pointer;
+    background: #f3f4f6;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+.crm-hide-btn:hover {
+    background: #e5e7eb;
+    color: #111827;
+}
+
+.crm-error-text {
+    color: #dc2626;
+    font-size: 13px;
+    font-weight: 500;
+    margin: -12px 0 20px 0;
+}
+
+.crm-forgot-section {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 24px;
+}
+
+.crm-forgot-link {
+    background: none;
+    border: none;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 0;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.crm-forgot-link:hover {
+    text-decoration: underline;
+}
+
+.crm-submit-btn {
+    width: 100%;
+    padding: 14px 24px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.crm-submit-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.crm-submit-btn:active {
+    transform: scale(0.98);
+}
+
+.crm-submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* ========================================
+   Remember Me Section Styles
+   ======================================== */
+
+.crm-remember-section {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.crm-checkbox-label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 13px;
+    color: #6b7280;
+    user-select: none;
+}
+
+.crm-checkbox-label input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+.crm-checkbox-custom {
+    width: 18px;
+    height: 18px;
+    background-color: #ffffff;
+    border: 2px solid #d1d5db;
+    border-radius: 4px;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.crm-checkbox-label:hover .crm-checkbox-custom {
+    border-color: #2563eb;
+}
+
+.crm-checkbox-label input[type="checkbox"]:checked ~ .crm-checkbox-custom {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+.crm-checkbox-label input[type="checkbox"]:checked ~ .crm-checkbox-custom::after {
+    content: '';
+    width: 5px;
+    height: 9px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    margin-bottom: 2px;
+}
+
+.crm-checkbox-text {
+    font-weight: 500;
+}
+
+/* ========================================
+   Loading Spinner Styles
+   ======================================== */
+
+.crm-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.crm-spinner {
+    width: 18px;
+    height: 18px;
+    animation: crm-spin 1s linear infinite;
+}
+
+.crm-spinner-opacity {
+    opacity: 0.25;
+}
+
+.crm-spinner-path {
+    opacity: 0.75;
+}
+
+@keyframes crm-spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* ========================================
+   Input Error State
+   ======================================== */
+
+.crm-input-error {
+    border-color: #dc2626 !important;
+}
+
+.crm-input-error:focus {
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1) !important;
+}
+
+/* ========================================
+   Role Badge Styles for Dashboard
+   ======================================== */
+
+.crm-role-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 8px;
+    border-radius: 9999px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-left: 8px;
+}
+
+.crm-role-badge-admin {
+    background-color: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fcd34d;
+}
+
+.crm-role-badge-manager {
+    background-color: #dbeafe;
+    color: #1e40af;
+    border: 1px solid #93c5fd;
+}
+
+.crm-role-badge-sales {
+    background-color: #d1fae5;
+    color: #065f46;
+    border: 1px solid #6ee7b7;
+}
+
+.crm-user-info-section {
+    display: flex;
+    align-items: center;
+}

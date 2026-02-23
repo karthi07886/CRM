@@ -1,0 +1,648 @@
+/* Modern CRM Signup Page Styles */
+
+.modern-crm-signup-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+    padding: 20px;
+}
+
+.modern-signup-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    min-height: 700px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+/* Left Section - Illustration */
+.modern-signup-illustration-section {
+    background: linear-gradient(135deg, #F3F4F6 0%, #E5E7EB 100%);
+    padding: 60px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.modern-signup-illustration-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 400px;
+    height: 400px;
+    background: rgba(102, 126, 234, 0.05);
+    border-radius: 50%;
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.modern-signup-illustration-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.modern-signup-icon {
+    font-size: 80px;
+    margin-bottom: 24px;
+    display: block;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.modern-signup-illustration-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1F2937;
+    margin-bottom: 12px;
+}
+
+.modern-signup-illustration-description {
+    font-size: 14px;
+    color: #6B7280;
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+/* Features List */
+.modern-signup-features {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 32px;
+    text-align: left;
+}
+
+.modern-feature-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    color: #374151;
+}
+
+.modern-feature-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.modern-feature-text {
+    font-weight: 500;
+}
+
+/* Testimonial */
+.modern-signup-testimonial {
+    padding: 20px;
+    background: white;
+    border-left: 4px solid #667eea;
+    border-radius: 8px;
+    margin-top: 24px;
+}
+
+.modern-testimonial-text {
+    font-size: 14px;
+    color: #4B5563;
+    font-style: italic;
+    margin-bottom: 12px;
+}
+
+.modern-testimonial-author {
+    font-size: 12px;
+    color: #9CA3AF;
+    font-weight: 600;
+}
+
+/* Right Section - Form */
+.modern-signup-form-section {
+    padding: 60px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow-y: auto;
+    max-height: 100vh;
+}
+
+.modern-signup-header {
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.modern-signup-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1F2937;
+    margin-bottom: 8px;
+}
+
+.modern-signup-subtitle {
+    font-size: 14px;
+    color: #6B7280;
+}
+
+/* Alert Messages */
+.modern-alert {
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.modern-alert-error {
+    background-color: #FEF2F2;
+    color: #EF4444;
+    border: 1px solid #FECACA;
+}
+
+.modern-alert-success {
+    background-color: #F0FDF4;
+    color: #16A34A;
+    border: 1px solid #BBFBAF;
+}
+
+/* Form Styles */
+.modern-signup-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.modern-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.modern-form-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Form Input Wrapper with Status */
+.modern-form-input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.modern-form-input {
+    width: 100%;
+    padding: 12px 16px;
+    padding-right: 40px;
+    border: 2px solid #E5E7EB;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    background-color: #F9FAFB;
+}
+
+.modern-form-input:focus {
+    outline: none;
+    border-color: #667eea;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.modern-form-input:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Input Status Colors */
+.modern-form-input-wrapper.valid .modern-form-input {
+    border-color: #10B981;
+    background-color: #F0FDF4;
+}
+
+.modern-form-input-wrapper.invalid .modern-form-input {
+    border-color: #EF4444;
+    background-color: #FEF2F2;
+}
+
+.modern-form-input-wrapper.validating .modern-form-input {
+    border-color: #F59E0B;
+    background-color: #FFFBEB;
+}
+
+/* Input Icons */
+.modern-input-icon,
+.modern-input-spinner {
+    position: absolute;
+    right: 12px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modern-input-icon {
+    animation: fadeIn 0.3s ease;
+}
+
+.modern-form-input-wrapper.valid .modern-input-icon {
+    color: #10B981;
+}
+
+.modern-form-input-wrapper.invalid .modern-input-icon {
+    color: #EF4444;
+}
+
+.modern-input-spinner {
+    color: #F59E0B;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Form Error */
+.modern-form-error {
+    color: #EF4444;
+    font-size: 12px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-top: 4px;
+}
+
+/* Password Toggle */
+.modern-password-toggle {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 4px;
+    transition: transform 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modern-password-toggle:hover:not(:disabled) {
+    transform: scale(1.2);
+}
+
+.modern-password-toggle:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+/* Password Strength Indicator */
+.modern-password-strength {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.modern-strength-bar {
+    height: 4px;
+    background-color: #E5E7EB;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.modern-strength-fill {
+    height: 100%;
+    border-radius: 2px;
+    transition: width 0.3s ease;
+}
+
+.modern-strength-weak {
+    background-color: #EF4444;
+    width: 33%;
+}
+
+.modern-strength-medium {
+    background-color: #F59E0B;
+    width: 66%;
+}
+
+.modern-strength-strong {
+    background-color: #10B981;
+    width: 100%;
+}
+
+.modern-strength-text {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.modern-strength-text-weak {
+    color: #EF4444;
+}
+
+.modern-strength-text-medium {
+    color: #F59E0B;
+}
+
+.modern-strength-text-strong {
+    color: #10B981;
+}
+
+/* Password Requirements */
+.modern-password-requirements {
+    padding: 12px;
+    background-color: #F9FAFB;
+    border: 1px solid #E5E7EB;
+    border-radius: 6px;
+    margin-top: 12px;
+}
+
+.modern-requirements-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6B7280;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.modern-requirements-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.modern-requirements-list li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: #9CA3AF;
+    transition: color 0.2s ease;
+}
+
+.modern-requirements-list li span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #E5E7EB;
+    border-radius: 3px;
+    font-size: 10px;
+    color: transparent;
+    transition: all 0.2s ease;
+}
+
+.modern-requirements-list li.met {
+    color: #10B981;
+}
+
+.modern-requirements-list li.met span {
+    background-color: #10B981;
+    border-color: #10B981;
+    color: white;
+}
+
+/* Submit Button */
+.modern-signup-btn {
+    padding: 12px 16px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 16px;
+    position: relative;
+    overflow: hidden;
+}
+
+.modern-signup-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}
+
+.modern-signup-btn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.modern-signup-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.modern-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.modern-spinner {
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+    animation: spin 1s linear infinite;
+}
+
+.modern-spinner-opacity {
+    opacity: 0.25;
+}
+
+.modern-spinner-path {
+    animation: dash 1.5s ease-in-out infinite;
+}
+
+@keyframes dash {
+    0% {
+        stroke-dasharray: 1, 150;
+        stroke-dashoffset: 0;
+    }
+    50% {
+        stroke-dasharray: 90, 150;
+        stroke-dashoffset: -35;
+    }
+    100% {
+        stroke-dasharray: 90, 150;
+        stroke-dashoffset: -124;
+    }
+}
+
+/* Back to Login Link */
+.modern-back-to-login {
+    text-align: center;
+    font-size: 14px;
+    color: #6B7280;
+    margin-top: 20px;
+}
+
+.modern-login-link {
+    background: none;
+    border: none;
+    color: #667eea;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.modern-login-link:hover {
+    color: #764ba2;
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .modern-signup-container {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .modern-signup-form-section {
+        padding: 40px 30px;
+    }
+
+    .modern-signup-illustration-section {
+        padding: 40px 30px;
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .modern-crm-signup-page {
+        padding: 10px;
+    }
+
+    .modern-signup-container {
+        border-radius: 12px;
+    }
+
+    .modern-signup-form-section {
+        padding: 30px 20px;
+    }
+
+    .modern-signup-title {
+        font-size: 22px;
+    }
+
+    .modern-form-group {
+        gap: 6px;
+    }
+
+    .modern-form-input {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    .modern-password-requirements {
+        padding: 10px;
+    }
+
+    .modern-requirements-list li {
+        font-size: 11px;
+        gap: 6px;
+    }
+}
+
+@media (max-width: 480px) {
+    .modern-signup-form-section {
+        padding: 24px 16px;
+    }
+
+    .modern-signup-title {
+        font-size: 20px;
+    }
+
+    .modern-form-label {
+        font-size: 12px;
+    }
+
+    .modern-form-input {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    .modern-signup-btn {
+        font-size: 14px;
+        padding: 10px 12px;
+    }
+
+    .modern-strength-text {
+        font-size: 11px;
+    }
+
+    .modern-password-requirements {
+        padding: 8px;
+    }
+
+    .modern-signup-icon {
+        font-size: 60px;
+    }
+
+    .modern-signup-illustration-title {
+        font-size: 20px;
+    }
+
+    .modern-signup-illustration-description {
+        font-size: 12px;
+    }
+}
